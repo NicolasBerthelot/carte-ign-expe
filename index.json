@@ -1,0 +1,445 @@
+{
+ "generated": "2026-12-14T22:33:20+00:00",
+ "source": "https://ministere-culture.s3.sbg.io.cloud.ovh.net/POP/memoire_palissy_merimee.csv",
+ "dataset": "https://www.data.gouv.fr/datasets/68e8bbfa16a41347e37c821c/",
+ "imageBaseUrl": "https://popcorn-prd-perf-assets.s3.gra.io.cloud.ovh.net/memoire/",
+ "columns": {
+  "refs": "References_Palissy_Merimee_lien_notice_en_cours",
+  "image": "Lien_vers_l_image",
+  "dept": "Departement",
+  "rank": "Rang_d_affichage_de_l_image_dans_les_bases_Palissy_et_Merimee",
+  "author": "Auteur_de_la_photographie",
+  "photographer": "Photographe",
+  "copyright": "Copyright",
+  "date": "Date_de_la_prise_de_vue"
+ },
+ "stats": {
+  "rows": 1311027,
+  "kept": 1251267,
+  "no_ref": 140,
+  "no_image": 56687,
+  "not_image": 123,
+  "no_dept": 2810,
+  "dept_from_ref": 611
+ },
+ "notices": 248145,
+ "photos": 609911,
+ "departements": {
+  "00": {
+   "notices": 4,
+   "size": 1790
+  },
+  "01": {
+   "notices": 2768,
+   "size": 321013
+  },
+  "02": {
+   "notices": 1725,
+   "size": 262633
+  },
+  "03": {
+   "notices": 1337,
+   "size": 244792
+  },
+  "04": {
+   "notices": 1278,
+   "size": 144821
+  },
+  "05": {
+   "notices": 1113,
+   "size": 162876
+  },
+  "06": {
+   "notices": 3720,
+   "size": 348945
+  },
+  "07": {
+   "notices": 1673,
+   "size": 366769
+  },
+  "08": {
+   "notices": 1586,
+   "size": 178609
+  },
+  "09": {
+   "notices": 4525,
+   "size": 607685
+  },
+  "10": {
+   "notices": 9095,
+   "size": 820030
+  },
+  "11": {
+   "notices": 3010,
+   "size": 393274
+  },
+  "12": {
+   "notices": 2039,
+   "size": 314940
+  },
+  "13": {
+   "notices": 2043,
+   "size": 263712
+  },
+  "14": {
+   "notices": 4400,
+   "size": 619074
+  },
+  "15": {
+   "notices": 1495,
+   "size": 238943
+  },
+  "16": {
+   "notices": 1366,
+   "size": 203999
+  },
+  "17": {
+   "notices": 2768,
+   "size": 414791
+  },
+  "18": {
+   "notices": 1182,
+   "size": 189224
+  },
+  "19": {
+   "notices": 1798,
+   "size": 352256
+  },
+  "21": {
+   "notices": 6506,
+   "size": 855441
+  },
+  "22": {
+   "notices": 5533,
+   "size": 915631
+  },
+  "23": {
+   "notices": 1349,
+   "size": 298099
+  },
+  "24": {
+   "notices": 2439,
+   "size": 287838
+  },
+  "25": {
+   "notices": 2906,
+   "size": 449837
+  },
+  "26": {
+   "notices": 2030,
+   "size": 215077
+  },
+  "27": {
+   "notices": 2778,
+   "size": 367731
+  },
+  "28": {
+   "notices": 1150,
+   "size": 201599
+  },
+  "29": {
+   "notices": 5912,
+   "size": 710611
+  },
+  "2A": {
+   "notices": 948,
+   "size": 149665
+  },
+  "2B": {
+   "notices": 1254,
+   "size": 175142
+  },
+  "30": {
+   "notices": 2017,
+   "size": 291094
+  },
+  "31": {
+   "notices": 1892,
+   "size": 298377
+  },
+  "32": {
+   "notices": 903,
+   "size": 135527
+  },
+  "33": {
+   "notices": 2421,
+   "size": 300687
+  },
+  "34": {
+   "notices": 2580,
+   "size": 381540
+  },
+  "35": {
+   "notices": 2809,
+   "size": 462126
+  },
+  "36": {
+   "notices": 5294,
+   "size": 454749
+  },
+  "37": {
+   "notices": 2622,
+   "size": 491001
+  },
+  "38": {
+   "notices": 988,
+   "size": 139313
+  },
+  "39": {
+   "notices": 2780,
+   "size": 366388
+  },
+  "40": {
+   "notices": 760,
+   "size": 104645
+  },
+  "41": {
+   "notices": 3424,
+   "size": 409073
+  },
+  "42": {
+   "notices": 1951,
+   "size": 252674
+  },
+  "43": {
+   "notices": 4041,
+   "size": 532559
+  },
+  "44": {
+   "notices": 1647,
+   "size": 222056
+  },
+  "45": {
+   "notices": 2494,
+   "size": 300169
+  },
+  "46": {
+   "notices": 912,
+   "size": 142655
+  },
+  "47": {
+   "notices": 1601,
+   "size": 236486
+  },
+  "48": {
+   "notices": 502,
+   "size": 107985
+  },
+  "49": {
+   "notices": 4987,
+   "size": 522098
+  },
+  "50": {
+   "notices": 9544,
+   "size": 683356
+  },
+  "51": {
+   "notices": 2563,
+   "size": 338989
+  },
+  "52": {
+   "notices": 2024,
+   "size": 258119
+  },
+  "53": {
+   "notices": 1080,
+   "size": 129466
+  },
+  "54": {
+   "notices": 2129,
+   "size": 285317
+  },
+  "55": {
+   "notices": 2472,
+   "size": 352120
+  },
+  "56": {
+   "notices": 7012,
+   "size": 708963
+  },
+  "57": {
+   "notices": 1270,
+   "size": 193254
+  },
+  "58": {
+   "notices": 2464,
+   "size": 368130
+  },
+  "59": {
+   "notices": 3867,
+   "size": 472539
+  },
+  "60": {
+   "notices": 3684,
+   "size": 534924
+  },
+  "61": {
+   "notices": 2509,
+   "size": 335761
+  },
+  "62": {
+   "notices": 6522,
+   "size": 568595
+  },
+  "63": {
+   "notices": 3407,
+   "size": 564821
+  },
+  "64": {
+   "notices": 2268,
+   "size": 251800
+  },
+  "65": {
+   "notices": 1156,
+   "size": 162137
+  },
+  "66": {
+   "notices": 2239,
+   "size": 366371
+  },
+  "67": {
+   "notices": 1629,
+   "size": 301017
+  },
+  "68": {
+   "notices": 1618,
+   "size": 239234
+  },
+  "69": {
+   "notices": 2862,
+   "size": 290024
+  },
+  "70": {
+   "notices": 1030,
+   "size": 148230
+  },
+  "71": {
+   "notices": 2329,
+   "size": 372288
+  },
+  "72": {
+   "notices": 3403,
+   "size": 405981
+  },
+  "73": {
+   "notices": 2077,
+   "size": 170725
+  },
+  "74": {
+   "notices": 1554,
+   "size": 261349
+  },
+  "75": {
+   "notices": 4858,
+   "size": 725653
+  },
+  "76": {
+   "notices": 4868,
+   "size": 439977
+  },
+  "77": {
+   "notices": 4559,
+   "size": 445654
+  },
+  "78": {
+   "notices": 2003,
+   "size": 272857
+  },
+  "79": {
+   "notices": 864,
+   "size": 185861
+  },
+  "80": {
+   "notices": 3276,
+   "size": 410863
+  },
+  "81": {
+   "notices": 1071,
+   "size": 161613
+  },
+  "82": {
+   "notices": 1094,
+   "size": 161738
+  },
+  "83": {
+   "notices": 2986,
+   "size": 314613
+  },
+  "84": {
+   "notices": 1065,
+   "size": 191114
+  },
+  "85": {
+   "notices": 2401,
+   "size": 262703
+  },
+  "86": {
+   "notices": 1711,
+   "size": 316362
+  },
+  "87": {
+   "notices": 2323,
+   "size": 461334
+  },
+  "88": {
+   "notices": 2066,
+   "size": 253072
+  },
+  "89": {
+   "notices": 5565,
+   "size": 740945
+  },
+  "90": {
+   "notices": 322,
+   "size": 42388
+  },
+  "91": {
+   "notices": 2439,
+   "size": 218809
+  },
+  "92": {
+   "notices": 474,
+   "size": 78748
+  },
+  "93": {
+   "notices": 731,
+   "size": 114043
+  },
+  "94": {
+   "notices": 471,
+   "size": 70997
+  },
+  "95": {
+   "notices": 1309,
+   "size": 220978
+  },
+  "97": {
+   "notices": 4,
+   "size": 679
+  },
+  "971": {
+   "notices": 128,
+   "size": 14214
+  },
+  "972": {
+   "notices": 154,
+   "size": 35494
+  },
+  "973": {
+   "notices": 95,
+   "size": 15820
+  },
+  "974": {
+   "notices": 195,
+   "size": 34614
+  },
+  "975": {
+   "notices": 30,
+   "size": 2697
+  },
+  "976": {
+   "notices": 16,
+   "size": 1594
+  }
+ }
+}
